@@ -1,0 +1,3 @@
+import {FaCalendarCheck,FaTooth,FaUserMd} from "react-icons/fa";import {FaArrowRight} from "react-icons/fa6";
+function FloatingCards(){const cards=[{title:"Book Appointment",text:"Schedule your dental visit easily.",icon:FaCalendarCheck,color:"green"},{title:"Dental Services",text:"Explore expert dental treatments.",icon:FaTooth,color:"pink"},{title:"Meet Doctors",text:"Experienced care you can trust.",icon:FaUserMd,color:"blue"}];return <section className="floatingCards">{cards.map(c=>{const Icon=c.icon;return <div className={`floatingCard ${c.color}`} key={c.title}><Icon/><h3>{c.title}</h3><p>{c.text}</p><span><FaArrowRight/></span></div>})}</section>}
+export default FloatingCards;

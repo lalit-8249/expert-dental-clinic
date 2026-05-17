@@ -1,0 +1,3 @@
+import {useParams,Link} from "react-router-dom";import Navbar from "../components/Navbar";import Footer from "../components/Footer";import {services} from "../data/servicesData";
+function ServiceDetails(){const{id}=useParams();const service=services.find(x=>x.id===id);if(!service)return <><Navbar/><div className="pageHero"><h1>Service Not Found</h1></div><Footer/></>;const Icon=service.icon;return <><Navbar/><section className="serviceDetails"><Icon className="detailIcon"/><h1>{service.title}</h1><p>{service.text}</p><p>Our team will guide you with a personalized treatment plan, clear explanation, and comfortable dental care experience.</p><Link to="/contact" className="primaryBtn">Book Appointment</Link></section><Footer/></>}
+export default ServiceDetails;

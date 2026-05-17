@@ -1,0 +1,3 @@
+import {BrowserRouter,Routes,Route} from "react-router-dom";import Home from "../pages/Home";import About from "../pages/About";import Services from "../pages/Services";import ServiceDetails from "../pages/ServiceDetails";import Doctors from "../pages/Doctors";import Insurance from "../pages/Insurance";import Contact from "../pages/Contact";
+function AppRoutes(){return <BrowserRouter><Routes><Route path="/" element={<Home/>}/><Route path="/about" element={<About/>}/><Route path="/services" element={<Services/>}/><Route path="/services/:id" element={<ServiceDetails/>}/><Route path="/doctors" element={<Doctors/>}/><Route path="/insurance" element={<Insurance/>}/><Route path="/contact" element={<Contact/>}/></Routes></BrowserRouter>}
+export default AppRoutes;
